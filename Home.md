@@ -33,9 +33,9 @@ TryQuest is an online testing platform which can be used to host different forms
 1. Check out and code on that branch.
 1. Submit a pull request.
 
-    1. Someone will review it.
-    1. If it passes review it will be merged.
-    1. Else, changes will be proposed, alter and it will be reviewed again.
+    * Someone will review it.
+    * If it passes review it will be merged.
+    * Else, changes will be proposed, alter and it will be reviewed again.
 
 
 1. Proceed to either create an issue or take up an existing one.
