@@ -1,5 +1,3 @@
-## Overview
-
 The application will be divided into two parts:
 * User Space.  
     This is the **open area** accessible to users.   
@@ -9,6 +7,8 @@ Features like tests exist in this segment.
 * Admin Space.  
     This segment exists to manage the website.   
 This is a **hidden segment** accessible to only the administrator of the instance. 
+
+## Overview
 
 Overview of the features:
 
