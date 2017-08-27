@@ -39,10 +39,3 @@ TryQuest is an online testing platform which can be used to host different forms
 
 
 1. Proceed to either create an issue or take up an existing one.
-
-
-### Contributors
-
-* [Sidhin S Thomas ( @ParadoxZero )](https://github.com/ParadoxZero)
-* [Bineeth ( @bineeth923 )](https://github.com/bineeth923)
- 
